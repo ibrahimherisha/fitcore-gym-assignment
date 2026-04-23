@@ -1,0 +1,424 @@
+/* Start Global Proprities */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    width: 100%;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.d-block {
+    display: block;
+}
+
+.float-left {
+    float: left;
+}
+
+.clear {
+    clear: both;
+}
+
+.w-45 {
+    width: 45%;
+}
+
+.w-100 {
+    width: 100%;
+}
+
+.w-95 {
+    width: 95%;
+}
+
+.w-50 {
+    width: 50%;
+}
+
+.w-40 {
+    width: 40%;
+}
+
+.w-20 {
+    width: 20%;
+}
+
+.w-26 {
+    width: 26%;
+}
+
+.w-30 {
+    width: 30%;
+}
+
+.h-64 {
+    height: 64px;
+}
+
+.paragraph-color {
+    color: oklch(0.446 .03 256.802);
+}
+
+.border-left {
+    border-left: 3px solid black;
+}
+
+.border-radius-10 {
+    border-radius: 10px;
+}
+
+.p-left-24 {
+    padding-left: 24px;
+}
+
+.m-side-5 {
+    margin: 0 5%;
+}
+
+.m-side-6 {
+    margin: 0 6%;
+}
+
+.m-left-7 {
+    margin-left: 7%;
+}
+
+.m-right-5 {
+    margin-right: 5%;
+}
+
+.m-right-10 {
+    margin-right: 10%;
+}
+
+.m-right-5px {
+    margin-right: 5px;
+}
+
+.m-top-12 {
+    margin-top: 12px;
+}
+
+.m-bottom-8 {
+    margin-bottom: 8px;
+}
+
+.m-bottom-10 {
+    margin-bottom: 10px;
+}
+
+.m-bottom-12 {
+    margin-bottom: 12px;
+}
+
+.m-bottom-24 {
+    margin-bottom: 24px;
+}
+
+.m-bottom-32 {
+    margin-bottom: 32px;
+}
+
+.m-auto {
+    margin: auto;
+}
+
+.bg-white {
+    background-color: white;
+}
+
+/* End Global Proprities */
+/* Start Hero Section */
+#hero-section {
+    padding: 116px 0;
+}
+
+.hero-content .heading h1 {
+    margin-bottom: 24px;
+}
+
+.hero-content .heading p {
+    color: oklch(0.446 .03 256.802);
+    margin-bottom: 30px;
+}
+
+.hero-img {
+    border-radius: 12px;
+}
+
+.hero-img img {
+    border-radius: 12px;
+}
+
+.links {
+    margin-bottom: 10px;
+}
+
+.journey-btn {
+    margin-right: 10px;
+    padding: 12px 18px;
+    background-color: black;
+    border-radius: 6px;
+}
+
+.journey-btn a {
+    color: white;
+}
+
+.learn-btn {
+    border: 1px solid oklch(87.2% .01 258.338);
+    padding: 12px 18px;
+    border-radius: 6px;
+}
+
+.learn-btn a {
+    color: oklch(37.3% .034 259.733);
+}
+
+/* End Hero Section */
+/* Start Why Choose Us Section */
+
+#choose-us {
+    padding-bottom: 80px;
+}
+
+.choose-us-head {
+    margin-bottom: 32px;
+}
+
+.choose-us-head h2 {
+
+    margin-bottom: 24px;
+}
+
+.choose-us-card {
+    float: left;
+    width: 26%;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+/* Start special case */
+.p-bottom-42 {
+    padding-bottom: 42px;
+}
+
+/* End special case */
+.card-blue {
+    background-color: rgb(219, 234, 254);
+    border: 1px solid rgb(21, 93, 252);
+}
+
+.card-green {
+    background-color: rgb(208, 250, 229);
+    border: 1px solid rgb(0, 153, 102);
+}
+
+.card-purple {
+    background-color: rgb(243, 232, 255);
+    border: 1px solid rgb(152, 16, 250);
+
+
+}
+
+.square-shape-border,
+.circle-shape-border,
+.square2-shape-border {
+    width: 22px;
+    height: 22px;
+    margin: auto;
+    border: 12px solid;
+    border-radius: 10px;
+}
+
+/* start Special Properities */
+.border-color-blue {
+    border-color: rgb(21, 93, 252);
+}
+
+.border-color-green {
+    border-color: rgb(0, 153, 102);
+}
+
+.border-color-purple {
+    border-color: rgb(152, 16, 250);
+}
+
+/* End Special Properities */
+.square-shape,
+.circle-shape,
+.square2-shape {
+    width: 11px;
+    height: 11px;
+    margin: 5.5px auto;
+    box-sizing: border-box;
+}
+
+/* End special case */
+/* End Why Choose Us Section */
+/* Start Members Section */
+#members {
+    background-color: rgb(249, 250, 251);
+    padding: 48px 0;
+}
+
+.member-card {
+    float: left;
+    padding: 10px;
+    border-radius: 10px;
+    /* border: 1px solid ; */
+}
+
+/* Start special case */
+.float-right {
+    float: right;
+}
+
+/* End special case */
+.member-img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    margin-right: 8px;
+}
+
+.member-img img {
+    border-radius: 50%;
+}
+
+.member-info p,
+.member-desc,
+.member-statistics p {
+    color: oklch(0.446 .03 256.802);
+}
+
+.member-statistics {
+    padding: 32px;
+    background-color: rgb(241, 245, 249);
+    border: 1px solid oklch(92.9% .013 255.508);
+    border-radius: 10px;
+}
+
+/* End Members Section */
+/* Start Booking Section */
+#booking {
+    background-color: #ffffff;
+    padding: 64px 0;
+}
+
+.book-form {
+    background-color: oklch(98.5% .002 247.839);
+    padding: 32px;
+    border-radius: 12px;
+}
+
+.book-form label {
+    margin-bottom: 8px;
+}
+
+.book-form input {
+    padding: 10px 16px;
+    border: 1px solid rgb(197, 197, 197);
+    border-radius: 8px;
+    margin-bottom: 16px;
+}
+
+.book-form select,
+.book-form textarea {
+    padding: 16px 18px;
+    border: 1px solid rgb(197, 197, 197);
+    border-radius: 8px;
+    margin-bottom: 22px;
+    resize: none;
+}
+
+.book-form button {
+    padding: 14px 24px;
+    border: 1px solid rgb(197, 197, 197);
+    border-radius: 8px;
+    background-color: black;
+    color: white;
+    margin-bottom: 24px;
+}
+
+/* End Booking Section */
+/* Start Footer */
+#footer {
+    background-color: rgb(16, 24, 40);
+    padding: 64px 0;
+}
+
+/* Strat Top Footer */
+
+.fitcore h3 {
+    color: white;
+    margin-bottom: 16px;
+}
+
+.fitcore li {
+    float: left;
+    margin-right: 12px;
+}
+
+.fitcore p,
+.fitcore li a {
+    color: oklch(70.7% .022 261.325);
+}
+
+.quick-links h4,
+.contact-info h4 {
+    color: white;
+    margin-bottom: 16px;
+}
+
+.quick-links ul li {
+    margin-bottom: 12px;
+}
+
+.quick-links ul li a {
+    color: oklch(70.7% .022 261.325);
+}
+
+.contact-info h5 {
+    color: white;
+    margin-bottom: 4px;
+}
+
+.contact-info p {
+    color: oklch(70.7% .022 261.325);
+}
+
+/* End Top Footer */
+/* Start Bottom Footer */
+.line {
+    width: 100%;
+    height: 1px;
+    background-color: oklch(70.7% .022 261.325);
+    margin-bottom: 16px;
+}
+
+.bottom-footer p,
+.bottom-footer a {
+    color: oklch(70.7% .022 261.325);
+}
+
+/* End Bottom Footer */
+/* End Footer */
